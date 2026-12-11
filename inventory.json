@@ -1,7 +1,7 @@
 {
   "dealership": "North Vancouver Nissan Infiniti North Vancouver",
-  "generated_at": "2026-12-10T04:07:37",
-  "vehicle_count": 1335,
+  "generated_at": "2026-12-11T01:15:58",
+  "vehicle_count": 1343,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -27,6 +27,12 @@
       "name": "Integra Type S 6MT2024 Acura",
       "vin": "19UDE5G92RA800425",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/e66b2a8ad0c2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Integra Elite A-Spec CVT2024 Acura",
+      "vin": "19UDE4H62RA800293",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/699ae38e6eb9.html",
       "condition": "used"
     },
     {
@@ -484,6 +490,12 @@
       "condition": "used"
     },
     {
+      "name": "SQ7 4.0T quattro 8sp Tiptronic2020 Audi",
+      "vin": "WA1AWAF75LD008499",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/e27717a61331.html",
+      "condition": "used"
+    },
+    {
       "name": "SQ7 4.0 TFSI quattro2026 Audi",
       "vin": "WA1AWBF74TD012971",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/43c786e6635d.html",
@@ -764,6 +776,12 @@
       "condition": "used"
     },
     {
+      "name": "X1 xDrive28i2023 BMW",
+      "vin": "WBX73EF03P5X75337",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/ade060d36a75.html",
+      "condition": "used"
+    },
+    {
       "name": "X1 M35i xDrive2024 BMW",
       "vin": "WBX13EF03R5021685",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/792d91292d64.html",
@@ -879,6 +897,12 @@
       "name": "Escalade 4WD Sport2024 Cadillac",
       "vin": "1GYS4EKT6RR302719",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/50104dbcade2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Escalade 4WD Sport2025 Cadillac",
+      "vin": "1GYS9FRL2SR195106",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/6d9945b109b7.html",
       "condition": "used"
     },
     {
@@ -1444,15 +1468,15 @@
       "condition": "used"
     },
     {
-      "name": "Civic Sedan LX CVT2020 Honda",
-      "vin": "2HGFC2F50LH002011",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/37c42cf2e005.html",
+      "name": "Civic Sedan SE CVT2018 Honda",
+      "vin": "2HGFC2F64JH024423",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/1e6f5a0e66f4.html",
       "condition": "used"
     },
     {
-      "name": "Civic Sedan EX CVT2022 Honda",
-      "vin": "2HGFE2F39NH130291",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/a62e5aae738c.html",
+      "name": "Civic Sedan LX CVT2020 Honda",
+      "vin": "2HGFC2F50LH002011",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/37c42cf2e005.html",
       "condition": "used"
     },
     {
@@ -1505,8 +1529,8 @@
     },
     {
       "name": "CR-V Hybrid EX-L AWD2025 Honda",
-      "vin": "2HKRS6H73SH201726",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/3fa11f4b2fdf.html",
+      "vin": "2HKRS6H70SH213364",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/14d61ad287bc.html",
       "condition": "used"
     },
     {
@@ -1549,12 +1573,6 @@
       "name": "CR-V LX 4WD2021 Honda",
       "vin": "2HKRW2H29MH230085",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/6e35b6448dda.html",
-      "condition": "used"
-    },
-    {
-      "name": "CR-V LX 4WD2021 Honda",
-      "vin": "2HKRW2H21MH202328",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/00a3c6a96594.html",
       "condition": "used"
     },
     {
@@ -1616,12 +1634,6 @@
       "name": "HR-V LX 2WD2023 Honda",
       "vin": "3CZRZ1H34PM100959",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/131bb1760810.html",
-      "condition": "used"
-    },
-    {
-      "name": "HR-V LX 2WD2023 Honda",
-      "vin": "3CZRZ1H30PM100845",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/833910f53a10.html",
       "condition": "used"
     },
     {
@@ -1717,6 +1729,12 @@
       "condition": "used"
     },
     {
+      "name": "Pilot V6 EXL NAVI 6AT AWD2017 Honda",
+      "vin": "5FNYF6H7XHB506888",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/ed5d6f68b5dc.html",
+      "condition": "used"
+    },
+    {
       "name": "Pilot EX HS 6AT2019 Honda",
       "vin": "5FNYF6H30KB506449",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/b914c279efb1.html",
@@ -1771,6 +1789,12 @@
       "condition": "used"
     },
     {
+      "name": "Elantra GT Sport DCT2018 Hyundai",
+      "vin": "KMHH35LEXJU035178",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/9af64365f2d1.html",
+      "condition": "used"
+    },
+    {
       "name": "Elantra Hybrid Luxury2023 Hyundai",
       "vin": "KMHLN4AJ0PU036900",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/7462d2c4410a.html",
@@ -1813,15 +1837,15 @@
       "condition": "used"
     },
     {
-      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
-      "vin": "KMHM54AC1SA102791",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/2323c94aad20.html",
+      "name": "IONIQ 5 Preferred AWD Long Range w/Ultimate Pkg2024 Hyundai",
+      "vin": "KM8KRDDF8RU281213",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/184a872a6e2f.html",
       "condition": "used"
     },
     {
-      "name": "Kona 2.0L AWD Preferred2019 Hyundai",
-      "vin": "KM8K2CAA9KU218747",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/f2c8e316c523.html",
+      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
+      "vin": "KMHM54AC1SA102791",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/2323c94aad20.html",
       "condition": "used"
     },
     {
@@ -1983,6 +2007,12 @@
       "condition": "used"
     },
     {
+      "name": "F-PACE 30t AWD 300 Sport2020 Jaguar",
+      "vin": "SADCN2GX1LA635955",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/0054467e7f83.html",
+      "condition": "used"
+    },
+    {
       "name": "F-PACE P575 SVR 575 Edition Auto2025 Jaguar",
       "vin": "SADCZ2FE6SA752126",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/60270b7fffa0.html",
@@ -2115,6 +2145,12 @@
       "condition": "used"
     },
     {
+      "name": "Telluride SX Limited AWD2023 Kia",
+      "vin": "5XYP5DGC8PG384539",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/7c2f2a75143b.html",
+      "condition": "used"
+    },
+    {
       "name": "Temerario2026 Lamborghini",
       "vin": "ZHWCC1ZC6TLA02629",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/295768b48813.html",
@@ -2223,12 +2259,6 @@
       "condition": "used"
     },
     {
-      "name": "Discovery HSE Luxury2017 Land Rover",
-      "vin": "SALRHBBV5HA016925",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/c4566f1b4ca9.html",
-      "condition": "used"
-    },
-    {
       "name": "Discovery Diesel Td6 HSE2018 Land Rover",
       "vin": "SALRR2RKXJA057307",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/bf781d0c5169.html",
@@ -2274,12 +2304,6 @@
       "name": "Range Rover Evoque 237hp HSE DYNAMIC2018 Land Rover",
       "vin": "SALVD2RX3JH299890",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/e6863a94e9af.html",
-      "condition": "used"
-    },
-    {
-      "name": "Range Rover Evoque P250 R-Dynamic SE2021 Land Rover",
-      "vin": "SALZL2FX9MH152888",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/e3a59bebc2a1.html",
       "condition": "used"
     },
     {
@@ -2336,6 +2360,12 @@
       "name": "Range Rover Sport V8 Supercharged Autobiography Dynamic (2)2019 Land Rover",
       "vin": "SALWV2RE5KA875974",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/bdac66561b16.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Sport V8 Supercharged HSE Dynamic2020 Land Rover",
+      "vin": "SALWR2SE8LA890954",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/cb4451353139.html",
       "condition": "used"
     },
     {
@@ -2459,6 +2489,12 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover Sport P400 Dynamic SE2026 Land Rover",
+      "vin": "SAL1L9FUXTA624731",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/35d4e00187e4.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover Velar P380 HSE R-Dynamic2019 Land Rover",
       "vin": "SALYM2EV3KA783005",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/217e3790ce9b.html",
@@ -2546,6 +2582,12 @@
       "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
       "vin": "SALGS2SE2MA415990",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/f9ab82633019.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
+      "vin": "SALGS2SE9MA420135",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/e5a5a0096769.html",
       "condition": "used"
     },
     {
@@ -2763,12 +2805,6 @@
       "condition": "used"
     },
     {
-      "name": "Levante S2017 Maserati",
-      "vin": "ZN661YUL3HX245645",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/411c916f3862.html",
-      "condition": "used"
-    },
-    {
       "name": "Quattroporte S Q4 GranLusso2017 Maserati",
       "vin": "ZAM56RRL7H1197479",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/605e1ac409e4.html",
@@ -2822,6 +2858,12 @@
       "name": "CX-50 GT AWD2024 Mazda",
       "vin": "7MMVABDMXRN217020",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/df227a5dc05b.html",
+      "condition": "used"
+    },
+    {
+      "name": "CX-70 PHEV GS-L AWD2025 Mazda",
+      "vin": "JM3KJCHA4S1107495",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/88f884140126.html",
       "condition": "used"
     },
     {
@@ -2967,6 +3009,12 @@
       "condition": "used"
     },
     {
+      "name": "C300 4MATIC Sedan2019 Mercedes-Benz",
+      "vin": "55SWF8EB6KU319780",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/31ae720b775d.html",
+      "condition": "used"
+    },
+    {
       "name": "C300 4MATIC Sedan2020 Mercedes-Benz",
       "vin": "55SWF8EB4LU326955",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/fb855c368993.html",
@@ -3006,12 +3054,6 @@
       "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KAF4HB7PR082708",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/a0a8253a27bc.html",
-      "condition": "used"
-    },
-    {
-      "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
-      "vin": "W1KAF4HB6PR086622",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/808b101af8d2.html",
       "condition": "used"
     },
     {
@@ -3139,6 +3181,12 @@
       "condition": "used"
     },
     {
+      "name": "CLA35 AMG 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1K5J5BB5PN379062",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/8eade390853c.html",
+      "condition": "used"
+    },
+    {
       "name": "CLE300 4MATIC Cabriolet2024 Mercedes-Benz",
       "vin": "W1KMK4HB0RF040166",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/4efb9b94bcbd.html",
@@ -3181,14 +3229,6 @@
       "condition": "used"
     },
     {
-      "name": "CLK63 AMG Coupe2007 Mercedes-Benz",
-      "vin": "WDB2093771F222301",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/e20c493fa5b4.html",
-      "condition": "used",
-      "price": 46995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "CLS450 4MATIC Coupe2019 Mercedes-Benz",
       "vin": "WDD2J5KB7KA011274",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/2b2924afb5ed.html",
@@ -3209,6 +3249,12 @@
       "condition": "used"
     },
     {
+      "name": "E350 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KZF8EB8PB157648",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/710a20e424f4.html",
+      "condition": "used"
+    },
+    {
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB3SA148042",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/d8c5f4c0e300.html",
@@ -3218,12 +3264,6 @@
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB9SA130337",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/4d29097a3198.html",
-      "condition": "used"
-    },
-    {
-      "name": "E400 4MATIC Coupe2018 Mercedes-Benz",
-      "vin": "WDD1J6GB2JF008682",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/56719c2f0117.html",
       "condition": "used"
     },
     {
@@ -3347,6 +3387,12 @@
       "condition": "used"
     },
     {
+      "name": "EQE500 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KEG2CBXPF021283",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/b7c5f79063dd.html",
+      "condition": "used"
+    },
+    {
       "name": "EQS AMG 4MATIC+ Sedan2023 Mercedes-Benz",
       "vin": "W1KCG5FB4PA040879",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/a69c8d666d57.html",
@@ -3362,6 +3408,12 @@
       "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KCG4EB6PA038580",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/50a4f9a45fd4.html",
+      "condition": "used"
+    },
+    {
+      "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KCG4EB2PA040598",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/78a6a0eecefb.html",
       "condition": "used"
     },
     {
@@ -3386,6 +3438,12 @@
       "name": "G580e SUV2025 Mercedes-Benz",
       "vin": "W1NWM0AB0SX013042",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/9b5df0b3dc9d.html",
+      "condition": "used"
+    },
+    {
+      "name": "G63 AMG SUV2019 Mercedes-Benz",
+      "vin": "WDCYC7HJ8KX311583",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/29eb756970b3.html",
       "condition": "used"
     },
     {
@@ -3571,12 +3629,6 @@
       "condition": "used"
     },
     {
-      "name": "GLB250 4MATIC SUV2023 Mercedes-Benz",
-      "vin": "W1N4M4HB9PW311266",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/1c4c5e60c5c4.html",
-      "condition": "used"
-    },
-    {
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB8SW418866",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/5fac74f2a719.html",
@@ -3592,12 +3644,6 @@
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB3SW401764",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/1cb3796c3e49.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLB35 AMG 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "W1N4M5BB8NW258216",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/b20efcf8987a.html",
       "condition": "used"
     },
     {
@@ -3628,12 +3674,6 @@
       "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
       "vin": "W1N0G8EB9MV282113",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/4495f619121f.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
-      "vin": "W1N0G8EB7MV319787",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/4efacc73942d.html",
       "condition": "used"
     },
     {
@@ -3805,6 +3845,12 @@
       "condition": "used"
     },
     {
+      "name": "GLC300 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1N0J8EB8PG152351",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/57edbca49115.html",
+      "condition": "used"
+    },
+    {
       "name": "GLC300 4MATIC SUV2024 Mercedes-Benz",
       "vin": "W1NKM4HB8RF178879",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/a891919d848b.html",
@@ -3901,6 +3947,12 @@
       "condition": "used"
     },
     {
+      "name": "GLC43 AMG 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N0G6EB2NV364741",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/d10a9ad0c669.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE 3502021 Mercedes-Benz",
       "vin": "4JGFB4KB1MA298323",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/64fbb1c0cd2a.html",
@@ -3934,12 +3986,6 @@
       "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
       "vin": "4JGFB4KB6NA602439",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/84f22a3ca7a2.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "4JGFB4KB0NA700110",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/2765e30a72b4.html",
       "condition": "used"
     },
     {
@@ -3994,6 +4040,12 @@
       "name": "GLE450 4MATIC SUV2022 Mercedes-Benz",
       "vin": "4JGFB5KB1NA774917",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/a5482efd2b38.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE450 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "4JGFB5KB0NA709136",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/49c5b09e9775.html",
       "condition": "used"
     },
     {
@@ -4450,12 +4502,6 @@
     },
     {
       "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
-      "vin": "1N6ED1EK7PN612832",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/fa90cf372ad7.html",
-      "condition": "used"
-    },
-    {
-      "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
       "vin": "1N6ED1EK3PN601925",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/cce21b34ff53.html",
       "condition": "used"
@@ -4600,14 +4646,6 @@
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/a3389e7b158f.html",
       "condition": "used",
       "price": 7999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Rogue S AWD CVT2013 Nissan",
-      "vin": "JN8AS5MV7DW147599",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/ed4185590e5f.html",
-      "condition": "used",
-      "price": 9999.0,
       "price_currency": "CAD"
     },
     {
@@ -5447,9 +5485,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Outback 3.6R Limited w/ Technology at2016 Subaru",
-      "vin": "4S4BSFNC7G3212228",
-      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/26196d306659.html",
+      "name": "Outback 3.6R Limited at2019 Subaru",
+      "vin": "4S4BSFNC2K3218365",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/09adbb4041e7.html",
       "condition": "used"
     },
     {
@@ -5746,6 +5784,12 @@
       "name": "Land Cruiser 19582025 Toyota",
       "vin": "JTEABFAJ4SK025544",
       "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/d5bf33936707.html",
+      "condition": "used"
+    },
+    {
+      "name": "Land Cruiser 19582025 Toyota",
+      "vin": "JTEABFAJ4SK019095",
+      "url": "https://willyml1979-dotcom.github.io/north-vancouver-nissan-infiniti-north-vancouver-mirror/used/b26fbabafacd.html",
       "condition": "used"
     },
     {
